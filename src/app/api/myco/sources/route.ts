@@ -4,8 +4,12 @@ import { loadSyncState } from "@/lib/knowledge/ingestionPipeline";
 import { KNOWLEDGE_CATEGORIES } from "@/lib/knowledge/knowledgeCategories";
 import { KNOWLEDGE_SOURCES } from "@/lib/knowledge/sourceRegistry";
 import { getWcvpStats } from "@/lib/knowledge/wcvpLookup";
+import { checkRateLimit, rateLimitResponse } from "@/lib/security";
 
-export async function GET() {
+export async function GET(req: Request) {
+  const rl = checkRateLimit(req, "myco-sources", 45, 60_000);
+  if (!rl.allowed) return rateLimitResponse(rl);
+
   const state = loadSyncState();
   const wcvp = await getWcvpStats();
   const countsBySource: Record<string, number> = {

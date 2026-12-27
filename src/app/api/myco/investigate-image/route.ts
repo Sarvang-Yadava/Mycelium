@@ -1,5 +1,13 @@
 import { NextResponse } from "next/server";
 import { lookupWcvpTaxa } from "@/lib/knowledge/wcvpLookup";
+import {
+  checkRateLimit,
+  exceedsContentLength,
+  forbiddenOriginResponse,
+  isAllowedOrigin,
+  matchesImageMagicBytes,
+  rateLimitResponse,
+} from "@/lib/security";
 
 export interface ImageInvestigationResult {
   supported: boolean;
@@ -24,10 +32,20 @@ const ALLOWED_MIME = new Set(["image/jpeg", "image/png", "image/webp"]);
 
 /**
  * REAL multimodal image-assisted plant investigation backed by server-side
- * Gemini 3.5 Flash Lite vision + verification against Kew's local 1.45M WCVP SQLite DB.
- * Never claims certain species ID from a single photograph.
+ * Gemini 3.5 Flash Lite vision + verification against Kew's WCVP checklist.
+ * Hardened with origin check, rate limiting, byte-size cap, and magic-byte validation.
  */
 export async function POST(req: Request) {
+  if (!isAllowedOrigin(req)) return forbiddenOriginResponse();
+  const rl = checkRateLimit(req, "myco-image", 6, 60_000);
+  if (!rl.allowed) return rateLimitResponse(rl);
+  if (exceedsContentLength(req, MAX_BYTES + 256_000)) {
+    return NextResponse.json(
+      { error: "Please choose an image smaller than 4 MB." },
+      { status: 413, headers: { "Cache-Control": "no-store" } }
+    );
+  }
+
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) {
     return NextResponse.json(
@@ -35,7 +53,7 @@ export async function POST(req: Request) {
         supported: false,
         error: "Image analysis requires GEMINI_API_KEY on the server.",
       },
-      { status: 503 }
+      { status: 503, headers: { "Cache-Control": "no-store" } }
     );
   }
 
@@ -51,7 +69,7 @@ export async function POST(req: Request) {
         { status: 400 }
       );
     }
-    if (file.size > MAX_BYTES) {
+    if (file.size === 0 || file.size > MAX_BYTES) {
       return NextResponse.json(
         { error: "Please choose an image smaller than 4 MB." },
         { status: 400 }
@@ -59,6 +77,13 @@ export async function POST(req: Request) {
     }
 
     const buf = Buffer.from(await file.arrayBuffer());
+    // Verify genuine binary image magic bytes (never trust declared MIME type alone)
+    if (!matchesImageMagicBytes(buf, file.type)) {
+      return NextResponse.json(
+        { error: "Invalid or corrupted image file header." },
+        { status: 400, headers: { "Cache-Control": "no-store" } }
+      );
+    }
     const base64 = buf.toString("base64");
 
     const prompt = [
@@ -172,11 +197,17 @@ export async function POST(req: Request) {
         "Safety boundary: Never consume, touch recklessly, or use a plant/fungus medicinally based on an AI photo investigation.",
     };
 
-    return NextResponse.json(payload, { status: 200 });
-  } catch (err) {
+    return NextResponse.json(payload, {
+      status: 200,
+      headers: {
+        "Cache-Control": "no-store",
+        "X-RateLimit-Remaining": String(rl.remaining),
+      },
+    });
+  } catch {
     return NextResponse.json(
-      { error: err instanceof Error ? err.message : "Image analysis failed." },
-      { status: 500 }
+      { error: "Image analysis failed. Please try again with a clear plant photo." },
+      { status: 500, headers: { "Cache-Control": "no-store" } }
     );
   }
 }

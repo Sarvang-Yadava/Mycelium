@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { createClient, type Client } from "@libsql/client";
 import { DatabaseSync } from "node:sqlite";
+import { escapeSqlLike } from "@/lib/security";
 
 export interface WcvpTaxonRecord {
   plantNameId: string;
@@ -288,11 +289,11 @@ export async function lookupWcvpTaxa(query: string, limit = 3): Promise<WcvpTaxo
 
       const pref = await turso.execute({
         sql: `SELECT * FROM wcvp_names
-              WHERE taxon_name_lc LIKE ?
+              WHERE taxon_name_lc LIKE ? ESCAPE '\\'
               AND taxon_status = 'Accepted'
               ORDER BY length(taxon_name) ASC
               LIMIT ?`,
-        args: [`${q}%`, limit],
+        args: [`${escapeSqlLike(q)}%`, limit],
       });
       if (pref.rows.length > 0) {
         return await Promise.all(
@@ -324,12 +325,12 @@ export async function lookupWcvpTaxa(query: string, limit = 3): Promise<WcvpTaxo
   const pref = db
     .prepare(
       `SELECT * FROM wcvp_names
-       WHERE taxon_name_lc LIKE ?
+       WHERE taxon_name_lc LIKE ? ESCAPE '\\'
        AND taxon_status = 'Accepted'
        ORDER BY length(taxon_name) ASC
        LIMIT ?`
     )
-    .all(`${q}%`, limit) as unknown as RawRow[];
+    .all(`${escapeSqlLike(q)}%`, limit) as unknown as RawRow[];
 
   return pref.map((r) => hydrateLocalRow(db, r));
 }
