@@ -1,6 +1,7 @@
 "use client";
 
 import { ChevronLeft, ChevronRight, Gauge, Pause, Play, RotateCcw } from "lucide-react";
+import { MobileExpandableStage } from "./MobileExpandableStage";
 
 export interface ReplayableAnimationProps {
   title: string;
@@ -175,7 +176,9 @@ export function ReplayableAnimation({
         />
       </div>
 
-      <div>{children}</div>
+      <MobileExpandableStage title={title} tone={tone}>
+        <div>{children}</div>
+      </MobileExpandableStage>
 
       {caption && (
         <div

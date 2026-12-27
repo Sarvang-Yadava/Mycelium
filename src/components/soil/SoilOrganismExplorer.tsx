@@ -6,6 +6,7 @@ import { ContentTag } from "@/components/ui/ContentTag";
 import {
   AnimatedArrow,
   ConnectedNode,
+  MobileExpandableStage,
   ScientificCallout,
 } from "@/components/science";
 
@@ -72,6 +73,7 @@ export function SoilOrganismExplorer({
       </div>
 
       {/* Anatomically Detailed Soil Habitat Cross-Section */}
+      <MobileExpandableStage title="Discover Life Inside the Soil" tone="dark">
       <div className="relative overflow-x-auto bg-[linear-gradient(180deg,#1a3f30_0%,#1c3626_16%,#3a2b1e_17%,#271d14_62%,#161813_100%)] sm:rounded-lg">
         <div
           className="relative mx-auto min-w-[660px]"
@@ -235,6 +237,7 @@ export function SoilOrganismExplorer({
           })}
         </div>
       </div>
+      </MobileExpandableStage>
 
       {/* Integrated Scientific Callout Panel */}
       <div className="grid gap-6 border-t border-botanical-sage/22 pt-5 md:grid-cols-12">

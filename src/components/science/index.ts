@@ -29,3 +29,6 @@ export type {
 
 export { ReplayableAnimation } from "./ReplayableAnimation";
 export type { ReplayableAnimationProps } from "./ReplayableAnimation";
+
+export { MobileExpandableStage } from "./MobileExpandableStage";
+export type { MobileExpandableStageProps } from "./MobileExpandableStage";

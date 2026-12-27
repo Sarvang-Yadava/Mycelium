@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { motion } from "motion/react";
 import { MoveHorizontal, RotateCcw } from "lucide-react";
+import { MobileExpandableStage } from "@/components/science";
 import {
   GEOLOGICAL_BANDS,
   PHYLO_NODES,
@@ -238,6 +239,7 @@ export function PhylogeneticTree({
           </span>
         </div>
 
+        <MobileExpandableStage title="Phylogenetic Tree of Land Plants" tone="dark">
         <div className="relative w-full overflow-x-auto rounded-lg bg-[#091b14] p-2 ring-1 ring-botanical-sage/20">
           <div className="relative min-w-[1180px]">
             <svg
@@ -468,6 +470,7 @@ export function PhylogeneticTree({
             </svg>
           </div>
         </div>
+        </MobileExpandableStage>
       </div>
 
       {/* Clear Color-Coded Legend */}

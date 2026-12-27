@@ -9,6 +9,7 @@ import {
   type OrganismGroup,
 } from "@/data/ecosystemSimulator";
 import { EcosystemGlyph } from "./EcosystemGlyphs";
+import { MobileExpandableStage } from "@/components/science";
 
 type LayerFilter = "all" | FoodWebLink["kind"];
 type WebMode = "explore" | "build";
@@ -329,6 +330,7 @@ export function FoodWebBuilder({ onConnectCount }: FoodWebBuilderProps) {
       </div>
 
       {/* Freeflow Open Canvas: Bold Curved SVG Arrows + Unclipped Floating HTML Names */}
+      <MobileExpandableStage title="Food Web Explorer" tone="dark">
       <div className="relative overflow-x-auto bg-[radial-gradient(ellipse_at_50%_42%,rgba(28,74,56,0.58)_0%,rgba(11,32,24,0.86)_72%,rgba(8,22,16,0.95)_100%)] px-2 py-3 sm:rounded-lg">
         <div className="relative mx-auto min-w-[760px] max-w-[1040px]" style={{ aspectRatio: "1000 / 580" }}>
           {/* Subtle Free-floating Trophic Guide Titles (No boxes) */}
@@ -520,6 +522,7 @@ export function FoodWebBuilder({ onConnectCount }: FoodWebBuilderProps) {
           })}
         </div>
       </div>
+      </MobileExpandableStage>
 
       {/* Freeflow Feedback & Active Organism Connections */}
       <div className="space-y-3 border-l-2 border-botanical-sage/55 pl-4">

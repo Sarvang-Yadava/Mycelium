@@ -6,6 +6,7 @@ import { CHLOROPLAST_PARTS, type ChloroplastPart } from "@/data/livingLeafLab";
 import {
   ConnectedNode,
   FloatingAnnotation,
+  MobileExpandableStage,
   ScientificCallout,
 } from "@/components/science";
 
@@ -60,6 +61,7 @@ export function ChloroplastExplorer({
       </div>
 
       {/* Sculpted Textured Chloroplast Cutaway */}
+      <MobileExpandableStage title="Chloroplast Architecture Cutaway" tone="dark">
       <div className="relative overflow-x-auto bg-[radial-gradient(ellipse_at_50%_46%,rgba(86,148,88,0.2)_0%,rgba(12,34,25,0.92)_74%)] sm:rounded-lg">
         <div
           className="relative mx-auto min-w-[660px]"
@@ -289,6 +291,7 @@ export function ChloroplastExplorer({
           />
         </div>
       </div>
+      </MobileExpandableStage>
 
       {/* Freeflow Structure Strip */}
       <div className="flex flex-wrap gap-x-5 gap-y-2">

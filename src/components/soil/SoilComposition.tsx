@@ -6,6 +6,7 @@ import { ContentTag } from "@/components/ui/ContentTag";
 import {
   AnimatedArrow,
   FloatingAnnotation,
+  MobileExpandableStage,
   ScientificCallout,
 } from "@/components/science";
 
@@ -116,6 +117,7 @@ export function SoilComposition({
       </div>
 
       {/* Textured Soil Pore Microstructure Cross-Section */}
+      <MobileExpandableStage title="Soil Composition Microstructure" tone="dark">
       <div className="relative overflow-x-auto bg-[linear-gradient(180deg,#1a1c17_0%,#141612_100%)] sm:rounded-lg">
         <div
           className="relative mx-auto min-w-[640px]"
@@ -284,6 +286,7 @@ export function SoilComposition({
           />
         </div>
       </div>
+      </MobileExpandableStage>
 
       {/* Scientific Callout */}
       <div className="grid gap-5 border-t border-botanical-sage/22 pt-4 md:grid-cols-12">

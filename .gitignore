@@ -40,6 +40,13 @@ yarn-error.log*
 /public/PLANTS/pexels-*.jpg
 /public/images/*.mp4
 
+# showcase video & video editing files
+/showcase_edit/
+/Mycelium_Showcase_*.mp4
+*.mp4
+*.mov
+*.webm
+
 # vercel
 .vercel
 

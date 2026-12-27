@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { ArrowUpRight, Eye, Redo2, RotateCcw, Trash2, Undo2 } from "lucide-react";
 import { motion } from "motion/react";
+import { MobileExpandableStage } from "@/components/science";
 import {
   ECOSYSTEM_SPECIES,
   VALID_FOOD_WEB_LINKS,
@@ -239,6 +240,7 @@ export function EcosystemSandbox({
       </div>
 
       {/* Freeflow Layered Temperate Diorama + Bold Relationship Arcs + Unclipped HTML Labels */}
+      <MobileExpandableStage title="Ecosystem Habitat Diorama" tone="dark">
       <div className="relative overflow-x-auto sm:rounded-lg">
         <div
           className="relative mx-auto min-w-[720px] max-w-[1040px] overflow-hidden bg-[#133327]"
@@ -450,6 +452,7 @@ export function EcosystemSandbox({
           })}
         </div>
       </div>
+      </MobileExpandableStage>
 
       {constraintNote && (
         <p className="border-l-2 border-[#e07a5f] pl-3.5 text-[0.9rem] text-[#f5cbbd]">
