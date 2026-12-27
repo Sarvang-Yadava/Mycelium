@@ -10,6 +10,7 @@ type HeaderSurface = "hero" | "paper" | "soil";
 export function SiteHeader() {
   const [surface, setSurface] = useState<HeaderSurface>("hero");
   const [scrolled, setScrolled] = useState(false);
+  const [headerHidden, setHeaderHidden] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("intro");
 
@@ -21,9 +22,19 @@ export function SiteHeader() {
   });
 
   useEffect(() => {
+    let lastY = window.scrollY;
+
     const updateSurface = () => {
       const y = window.scrollY;
       setScrolled(y > 32);
+
+      // Hide header when scrolling UP; reveal it only when scrolling DOWN (or at very top)
+      if (y <= 40) {
+        setHeaderHidden(false);
+      } else if (Math.abs(y - lastY) > 6) {
+        setHeaderHidden(y < lastY);
+      }
+      lastY = y;
 
       const probeY = 72;
       const sections = document.querySelectorAll<HTMLElement>("[data-surface]");
@@ -86,7 +97,9 @@ export function SiteHeader() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-40 border-b transition-colors duration-300 ${shellClasses}`}
+        className={`fixed inset-x-0 top-0 z-40 border-b transition-[transform,colors] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+          headerHidden && !drawerOpen ? "-translate-y-full" : "translate-y-0"
+        } ${shellClasses}`}
       >
         <div className="mx-auto flex h-20 max-w-[92rem] items-center justify-between gap-6 px-6 sm:px-10 lg:px-14">
           {/* Botanical Wordmark */}
