@@ -1,0 +1,242 @@
+import type { TopicSource } from "./schema";
+
+/**
+ * Verified canonical reference registry. Every URL points to an established
+ * scientific, educational, or taxonomic institution.
+ */
+export const SOURCES = {
+  openstaxCh8: {
+    name: "OpenStax Biology 2e — Ch. 8: Photosynthesis",
+    url: "https://openstax.org/books/biology-2e/pages/8-introduction",
+    type: "textbook",
+    reference: "Light-dependent reactions, Calvin cycle, pigments, and chloroplast structure.",
+  },
+  openstaxCh8_1: {
+    name: "OpenStax Biology 2e — 8.1 Overview of Photosynthesis",
+    url: "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+    type: "textbook",
+    reference: "Photosynthetic summary equation, mesophyll anatomy, and stomata.",
+  },
+  openstaxCh8_2: {
+    name: "OpenStax Biology 2e — 8.2 Light-Dependent Reactions",
+    url: "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis",
+    type: "textbook",
+    reference: "Chlorophyll absorbance, photosystems II & I, ATP and NADPH generation.",
+  },
+  openstaxCh8_3: {
+    name: "OpenStax Biology 2e — 8.3 Using Light Energy to Make Organic Molecules",
+    url: "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules",
+    type: "textbook",
+    reference: "Calvin cycle stages: carbon fixation via RuBisCO, reduction to G3P, and RuBP regeneration.",
+  },
+  hhmiPhotosynthesis: {
+    name: "HHMI BioInteractive — Photosynthesis",
+    url: "https://www.biointeractive.org/classroom-resources/photosynthesis",
+    type: "research-institution",
+    reference: "Modular multimedia series detailing leaf anatomy, chloroplast light reactions, and the Calvin cycle.",
+  },
+  labxchangeEnergyFlow: {
+    name: "LabXchange — Role of Photosynthesis in Energy Flow (NGSS MS-LS1-6)",
+    url: "https://www.labxchange.org/c/ngss/life-sciences/grades-6-8/ms-ls1-6-role-of-photosynthesis-in-energy-flow",
+    type: "research-institution",
+    reference: "Constructing explanations of solar-to-chemical energy conversion and cycling of carbon, hydrogen, and oxygen.",
+  },
+  labxchangeNcertCh13: {
+    name: "LabXchange — Photosynthesis in Higher Plants (NCERT Ch. 13)",
+    url: "https://www.labxchange.org/c/ncert/biology/class-xi/chapter-13-photosynthesis-in-higher-plants",
+    type: "textbook",
+    reference: "Pigment spectra, non-cyclic electron transport (Z-scheme), C3/C4 pathways, and Blackman's law of limiting factors.",
+  },
+  netlogoChloroplasts: {
+    name: "Northwestern NetLogo — Chloroplasts and Food",
+    url: "https://ccl.northwestern.edu/netlogo/models/ChloroplastsandFood",
+    type: "research-institution",
+    reference: "Agent-based simulation illustrating matter inputs (CO₂, H₂O) and outputs in plant chloroplasts under varying light.",
+  },
+  isprSunEbook: {
+    name: "ISPR / SUN Project — Chloroplast & Photosynthesis e-Book",
+    url: "https://www.photosynthesis-research.org/web-resources/sun-chloroplast-e-book/",
+    type: "research-institution",
+    reference: "Interactive molecular landscape of thylakoid membranes, photosystems I & II, and electron transport.",
+  },
+  ospsgxThreeFactors: {
+    name: "OSPSGX — Photosynthesis Rate (3 Limiting Factors)",
+    url: "https://sg.iwant2study.org/ospsgx/index.php/interactive-resources/biology/1167-photosynthesis-3-factors",
+    type: "research-institution",
+    reference: "Qualitative virtual experiment demonstrating how light intensity, CO₂, and temperature jointly limit photosynthesis.",
+  },
+  openstaxCh25: {
+    name: "OpenStax Biology 2e — Ch. 25: Seedless Plants",
+    url: "https://openstax.org/books/biology-2e/pages/25-seedless-plants",
+    type: "textbook",
+    reference: "Early land plant colonization, bryophytes (mosses), and seedless vascular ferns.",
+  },
+  openstaxCh26: {
+    name: "OpenStax Biology 2e — Ch. 26: Seed Plants",
+    url: "https://openstax.org/books/biology-2e/pages/26-seed-plants",
+    type: "textbook",
+    reference: "Evolution of pollen and seeds across gymnosperms and angiosperms.",
+  },
+  openstaxCh30_1: {
+    name: "OpenStax Biology 2e — 30.1 The Plant Body",
+    url: "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+    type: "textbook",
+    reference: "Meristems and dermal, vascular, and ground tissue systems.",
+  },
+  openstaxCh30_2: {
+    name: "OpenStax Biology 2e — 30.2 Stems",
+    url: "https://openstax.org/books/biology-2e/pages/30-2-stems",
+    type: "textbook",
+    reference: "Stem anatomy, vascular bundles, secondary growth, and modified stems.",
+  },
+  openstaxCh30_3: {
+    name: "OpenStax Biology 2e — 30.3 Roots",
+    url: "https://openstax.org/books/biology-2e/pages/30-3-roots",
+    type: "textbook",
+    reference: "Taproot and fibrous systems, root zones, root hairs, and adventitious roots.",
+  },
+  openstaxCh30_4: {
+    name: "OpenStax Biology 2e — 30.4 Leaves",
+    url: "https://openstax.org/books/biology-2e/pages/30-4-leaves",
+    type: "textbook",
+    reference: "Leaf blade morphology, cuticle, mesophyll layers, and stomatal adaptations.",
+  },
+  openstaxCh30_5: {
+    name: "OpenStax Biology 2e — 30.5 Water & Solute Transport",
+    url: "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+    type: "textbook",
+    reference: "Water potential, cohesion-tension in xylem, transpiration, and pressure flow in phloem.",
+  },
+  openstaxCh30_6: {
+    name: "OpenStax Biology 2e — 30.6 Sensory Systems & Responses",
+    url: "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+    type: "textbook",
+    reference: "Phytohormones including auxin, gibberellins, cytokinins, ethylene, and abscisic acid.",
+  },
+  openstaxCh31_1: {
+    name: "OpenStax Biology 2e — 31.1 Nutritional Requirements",
+    url: "https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants",
+    type: "textbook",
+    reference: "Macronutrients, micronutrients, mycorrhizae, and nitrogen fixation.",
+  },
+  openstaxCh32_1: {
+    name: "OpenStax Biology 2e — 32.1 Plant Reproduction",
+    url: "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure",
+    type: "textbook",
+    reference: "Floral organs, pollination syndromes, double fertilization, seeds, and fruits.",
+  },
+  openstaxCh44: {
+    name: "OpenStax Biology 2e — Ch. 44: Ecology & the Biosphere",
+    url: "https://openstax.org/books/biology-2e/pages/44-ecology-and-the-biosphere",
+    type: "textbook",
+    reference: "Terrestrial biomes including temperate/tropical forests, grasslands, and deserts.",
+  },
+  openstaxCh45: {
+    name: "OpenStax Biology 2e — Ch. 45: Population & Community Ecology",
+    url: "https://openstax.org/books/biology-2e/pages/45-population-and-community-ecology",
+    type: "textbook",
+    reference: "Species interactions, primary and secondary succession, and invasive dynamics.",
+  },
+  openstaxCh46: {
+    name: "OpenStax Biology 2e — Ch. 46: Ecosystems",
+    url: "https://openstax.org/books/biology-2e/pages/46-ecosystems",
+    type: "textbook",
+    reference: "Primary production, decomposition, and global biogeochemical nutrient cycles.",
+  },
+  openstaxCh47: {
+    name: "OpenStax Biology 2e — Ch. 47: Conservation Biology & Biodiversity",
+    url: "https://openstax.org/books/biology-2e/pages/47-conservation-biology-and-biodiversity",
+    type: "textbook",
+    reference: "Biodiversity metrics, habitat restoration, threats, and conservation strategies.",
+  },
+  kewPowo: {
+    name: "Kew — Plants of the World Online (POWO)",
+    url: "https://powo.science.kew.org/",
+    type: "database",
+    reference: "World Checklist of Vascular Plants (WCVP) accepted names, synonyms, and native ranges.",
+  },
+  kewScience: {
+    name: "Royal Botanic Gardens, Kew — Science",
+    url: "https://www.kew.org/science",
+    type: "research-institution",
+    reference: "Global plant taxonomy, conservation assessments, and Millennium Seed Bank research.",
+  },
+  gbif: {
+    name: "GBIF — Global Biodiversity Information Facility",
+    url: "https://www.gbif.org/",
+    type: "database",
+    reference: "Standardized Darwin Core species occurrence records from herbaria, museums, and field surveys.",
+  },
+  usdaNrcs: {
+    name: "USDA Natural Resources Conservation Service — Soil Health",
+    url: "https://www.nrcs.usda.gov/",
+    type: "agency",
+    reference: "Four soil health principles: minimize disturbance, cover, biodiversity, continuous living roots.",
+  },
+  usdaWss: {
+    name: "USDA Web Soil Survey (WSS)",
+    url: "https://websoilsurvey.nrcs.usda.gov/",
+    type: "database",
+    reference: "National Cooperative Soil Survey maps, texture classes, drainage, and erosion hazard ratings.",
+  },
+  natGeoEducation: {
+    name: "National Geographic Education — Biomes & Adaptations",
+    url: "https://education.nationalgeographic.org/",
+    type: "research-institution",
+    reference: "Terrestrial and coastal biomes including desert, rainforest, wetland, and arctic tundra ecology.",
+  },
+  smithsonianNatHist: {
+    name: "Smithsonian National Museum of Natural History — Botany",
+    url: "https://naturalhistory.si.edu/",
+    type: "research-institution",
+    reference: "Plant morphology, evolutionary adaptations, herbarium specimens, and biodiversity collections.",
+  },
+  faoForestry: {
+    name: "FAO — Coastal Mangroves & Forest Ecosystems",
+    url: "https://www.fao.org/",
+    type: "agency",
+    reference: "Global mangrove extent, coastal protection services, and soil blue carbon synthesis.",
+  },
+  faoRestoration: {
+    name: "FAO — UN Decade on Ecosystem Restoration",
+    url: "https://www.fao.org/ecosystem-restoration/en/",
+    type: "agency",
+    reference: "Standards of practice guiding terrestrial, freshwater, and coastal ecosystem recovery.",
+  },
+  pollinatorOrg: {
+    name: "Pollinator Partnership",
+    url: "https://www.pollinator.org/",
+    type: "research-institution",
+    reference: "Native plant-pollinator interactions, habitat guides, and pollinator conservation science.",
+  },
+  cambridgePlantEvolution: {
+    name: "University of Cambridge Botanic Garden — Evolution of Plants Trail",
+    url: "https://www.botanic.cam.ac.uk/learning/trails/plant-evolution/",
+    type: "research-institution",
+    reference: "Freshwater charophytes (~470 Ma), bryophytes, vascular plants (~425 Ma), gymnosperms, and angiosperms (~140 Ma).",
+  },
+  openstaxCh25_1: {
+    name: "OpenStax Biology 2e — 25.1 Early Plant Life",
+    url: "https://openstax.org/books/biology-2e/pages/25-1-early-plant-life",
+    type: "textbook",
+    reference: "Charophyte synapomorphies, sporopollenin, Ordovician land colonization, bryophytes, and Silurian Cooksonia.",
+  },
+  openstaxCh26_1: {
+    name: "OpenStax Biology 2e — 26.1 Evolution of Seed Plants",
+    url: "https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants",
+    type: "textbook",
+    reference: "Dominant sporophytes, heterospory, pollen (male gametophyte), ovules, seeds, gymnosperms, and angiosperms.",
+  },
+  bgsFossilPlants: {
+    name: "British Geological Survey — Fossil Plants",
+    url: "https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/plants-2/",
+    type: "agency",
+    reference: "Silurian Cooksonia, Devonian Rhynie chert, and Carboniferous coal-swamp flora (Lepidodendron, Calamites).",
+  },
+  uwMajorEventsLandPlants: {
+    name: "University of Wisconsin — Major Events in the Evolution of Land Plants",
+    url: "https://carollee.labs.wisc.edu/Evolution410_Reading/MajorEventsEvolutionLandPlants.pdf",
+    type: "research-institution",
+    reference: "Major transitions across embryophytes, tracheophytes, spermatophytes, and angiosperms.",
+  },
+} satisfies Record<string, TopicSource>;

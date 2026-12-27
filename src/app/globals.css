@@ -1,0 +1,563 @@
+@import "tailwindcss";
+
+:root {
+  /* Sophisticated Green Botanical Identity */
+  --botanical-forest: #102d23;   /* Deep forest green */
+  --botanical-canopy: #194735;   /* Canopy green */
+  --botanical-fern: #477653;     /* Fern green */
+  --botanical-sage: #8ba77a;     /* Sage green */
+  --botanical-moss: #d5e0c8;     /* Pale moss */
+  --botanical-cream: #f3f2e7;    /* Botanical cream */
+
+  /* Extended tonal ramp mapped to existing semantic utility names for seamless harmony */
+  --ivory-50: #f8f8f1;
+  --ivory-100: #f3f2e7;          /* Botanical cream */
+  --ivory-200: #e5eadb;          /* Soft moss-tinted paper */
+  --ivory-300: #d5e0c8;          /* Pale moss hairline/surface */
+  --parchment-line: #becdb0;
+
+  --forest-950: #0b2019;         /* Deepest forest shadow */
+  --forest-900: #102d23;         /* Deep forest green */
+  --forest-800: #194735;         /* Canopy green */
+  --forest-700: #2b5d44;         /* Mid canopy */
+  --forest-600: #477653;         /* Fern green */
+
+  --moss-500: #477653;           /* Fern accent */
+  --sage-400: #6f9062;
+  --sage-300: #8ba77a;           /* Sage green */
+
+  --loam-950: #0d231b;           /* Deep green-earth base */
+  --loam-900: #133126;           /* Rich forest floor */
+  --loam-800: #1c4434;           /* Canopy-shadowed humus */
+  --ochre-500: #477653;          /* Primary botanical accent (light surfaces) */
+  --ochre-300: #b7cea6;          /* Soft sage-moss highlight (dark surfaces) */
+
+  --ink-primary: #12241c;
+  --ink-secondary: #2e483c;
+  --ink-muted: #4b6557;
+  --ink-on-dark: #f3f2e7;
+  --ink-on-dark-muted: #c8d6be;
+
+  --background: var(--botanical-cream);
+  --foreground: var(--ink-primary);
+  --border-hairline: var(--parchment-line);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* Named green botanical tokens */
+  --color-botanical-forest: #102d23;
+  --color-botanical-canopy: #194735;
+  --color-botanical-fern: #477653;
+  --color-botanical-sage: #8ba77a;
+  --color-botanical-moss: #d5e0c8;
+  --color-botanical-cream: #f3f2e7;
+
+  /* Mapped legacy tokens */
+  --color-ivory-50: var(--ivory-50);
+  --color-ivory-100: var(--ivory-100);
+  --color-ivory-200: var(--ivory-200);
+  --color-ivory-300: var(--ivory-300);
+  --color-forest-950: var(--forest-950);
+  --color-forest-900: var(--forest-900);
+  --color-forest-800: var(--forest-800);
+  --color-forest-700: var(--forest-700);
+  --color-forest-600: var(--forest-600);
+  --color-moss-500: var(--moss-500);
+  --color-sage-400: var(--sage-400);
+  --color-sage-300: var(--sage-300);
+  --color-loam-950: var(--loam-950);
+  --color-loam-900: var(--loam-900);
+  --color-loam-800: var(--loam-800);
+  --color-ochre-500: var(--ochre-500);
+  --color-ochre-300: var(--ochre-300);
+  --color-ink-primary: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+
+  --font-serif: var(--font-rallomy), "Rallomy", Georgia, serif;
+  --font-display-leaf: var(--font-mobalys), "Mobalys", Georgia, serif;
+  --font-sans: var(--font-munday), "The Munday", system-ui, sans-serif;
+  --font-mono: var(--font-ibm-mono), "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--botanical-cream);
+    color: var(--ink-primary);
+    scroll-padding-top: 5.5rem;
+    overflow-x: clip;
+    overscroll-behavior-y: none;
+  }
+
+  button,
+  a {
+    touch-action: manipulation;
+  }
+
+  body {
+    background-color: var(--botanical-cream);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    font-size: clamp(1.0625rem, 1rem + 0.18vw, 1.2rem);
+    line-height: 1.78;
+    letter-spacing: 0.015em;
+    text-align: start;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    letter-spacing: 0.012em;
+    line-height: 1.16;
+    -webkit-text-stroke: 0.35px currentColor;
+    text-wrap: balance;
+  }
+
+  h1 .italic,
+  h2 .italic,
+  h3 .italic {
+    font-family: var(--font-display-leaf);
+    font-style: normal;
+    letter-spacing: 0.02em;
+    -webkit-text-stroke: 0.25px currentColor;
+  }
+
+  .font-leaf {
+    font-family: var(--font-display-leaf);
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :where(a:any-link, button, summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--botanical-sage);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background-color: var(--botanical-canopy);
+    color: var(--botanical-cream);
+  }
+}
+
+/* Visually hidden utility keeping focusable skip links accessible */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Synchronous pre-hydration curtain preventing any glimpse of the page before the opening root animation */
+html[data-intro-pending="1"] {
+  background-color: #f3f2e7;
+  overflow: hidden;
+}
+
+html[data-intro-pending="1"] body {
+  background-color: #f3f2e7;
+  overflow: hidden;
+}
+
+html[data-intro-pending="1"] #main-content,
+html[data-intro-pending="1"] header,
+html[data-intro-pending="1"] footer,
+html[data-intro-pending="1"] aside[aria-label="Chapter progress navigation"] {
+  visibility: hidden;
+}
+
+html[data-intro-pending="1"]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 65;
+  background-color: #f3f2e7;
+  pointer-events: none;
+}
+
+/* Archival botanical journal texture — CSS-only */
+.paper-grain {
+  background-image: radial-gradient(
+      rgba(16, 45, 35, 0.032) 0.75px,
+      transparent 0.75px
+    ),
+    radial-gradient(rgba(71, 118, 83, 0.028) 0.75px, transparent 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+}
+
+/* Layered green canopy atmosphere */
+.canopy-depth-gradient {
+  background: linear-gradient(
+    180deg,
+    #102d23 0%,
+    #14372a 22%,
+    #194735 48%,
+    #123126 78%,
+    #0d231b 100%
+  );
+}
+
+/* Light botanical journal chapter variant (optional reader appearance) */
+.journal-chapter-surface {
+  background: linear-gradient(
+    180deg,
+    #dce6d1 0%,
+    #edf1e4 18%,
+    #f3f2e7 55%,
+    #e7eee0 100%
+  );
+}
+
+/* Complete dark obsidian-brown surface for soil/earthy chapters in Night Mode */
+.earth-black-surface {
+  background: linear-gradient(
+    180deg,
+    #090705 0%,
+    #0e0b08 45%,
+    #080605 100%
+  );
+}
+
+/* Deep forest dark green surface for leafy/canopy chapters in Night Mode */
+.forest-night-surface {
+  background: linear-gradient(
+    180deg,
+    #071711 0%,
+    #0b2219 48%,
+    #06140f 100%
+  );
+}
+
+/* Distinct section identities requested by user */
+.section-underground-black {
+  background: linear-gradient(180deg, #040403 0%, #090907 52%, #050504 100%);
+}
+
+.section-sand-yellow {
+  background: linear-gradient(180deg, #2d2312 0%, #3d3017 48%, #281f10 100%);
+}
+.section-sand-yellow-light {
+  background: linear-gradient(180deg, #f7efd7 0%, #f0e3bd 50%, #f5ebd0 100%);
+}
+
+.section-leaf-green {
+  background: linear-gradient(180deg, #1f4c34 0%, #2b6645 48%, #1e4731 100%);
+}
+.section-leaf-green-light {
+  background: linear-gradient(180deg, #e7f5e1 0%, #d9edd2 52%, #e4f3df 100%);
+}
+
+.section-survival-green {
+  background: linear-gradient(180deg, #061810 0%, #0a2419 50%, #05130d 100%);
+}
+
+.section-ecosystem-blue {
+  background: linear-gradient(180deg, #07192b 0%, #0d2b47 50%, #061524 100%);
+}
+.section-ecosystem-blue-light {
+  background: linear-gradient(180deg, #e6f0f8 0%, #d8e7f4 52%, #e4eef7 100%);
+}
+
+.section-evolution-brown {
+  background: linear-gradient(180deg, #1f140c 0%, #2f1f14 50%, #170e08 100%);
+}
+.section-evolution-brown-light {
+  background: linear-gradient(180deg, #f2e6d8 0%, #e7d6c1 52%, #efe2d2 100%);
+}
+
+.section-atlas-black {
+  background-color: #050505;
+}
+.section-atlas-white {
+  background-color: #ffffff;
+}
+
+/* Smooth organic floating leaf crossing section boundaries */
+@keyframes boundary-leaf-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-6deg) scale(1);
+  }
+  35% {
+    transform: translate3d(6px, -7px, 0) rotate(2deg) scale(1.03);
+  }
+  70% {
+    transform: translate3d(-4px, -3px, 0) rotate(6deg) scale(0.99);
+  }
+}
+
+.boundary-leaf {
+  will-change: transform;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: boundary-leaf-drift 7.5s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+  }
+}
+
+/* Fluid editorial type helpers — generous airy botanical spacing */
+.text-hero-title {
+  font-size: clamp(3.6rem, 2.3rem + 4.4vw, 6.25rem);
+  line-height: 1.06;
+  letter-spacing: 0.015em;
+}
+
+.text-chapter-title {
+  font-size: clamp(2.65rem, 1.85rem + 2.7vw, 4.35rem);
+  line-height: 1.14;
+  letter-spacing: 0.012em;
+}
+
+.text-section-title {
+  font-size: clamp(1.85rem, 1.45rem + 1vw, 2.55rem);
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+}
+
+.text-editorial-lead {
+  font-size: clamp(1.375rem, 1.18rem + 0.8vw, 2.05rem);
+  line-height: 1.48;
+  letter-spacing: 0.01em;
+}
+
+/* Smooth GPU-composited ambient pollen drift (reduced-motion safe) */
+@keyframes pollen-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  33% {
+    transform: translate3d(12px, -18px, 0);
+  }
+  66% {
+    transform: translate3d(-10px, -26px, 0);
+  }
+}
+
+.pollen-mote {
+  will-change: transform;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: pollen-drift 26s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+  }
+}
+
+/* Subtle Myco sway */
+@keyframes myco-sway {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -3px, 0) rotate(1.4deg);
+  }
+}
+
+.myco-breathe {
+  transform-origin: bottom center;
+  will-change: transform;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: myco-sway 5.6s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+  }
+}
+
+/* Gentle root-node ring pulse */
+@keyframes node-ripple {
+  0%,
+  100% {
+    transform: scale(0.95);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.24);
+    opacity: 0.85;
+  }
+}
+
+.node-pulse {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: node-ripple 3.2s ease-in-out infinite;
+  }
+}
+
+/* Gentle scroll-cue pulse */
+@keyframes cue-drift {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translateY(8px);
+    opacity: 0.35;
+  }
+}
+
+.scroll-cue-line {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: cue-drift 2.6s cubic-bezier(0.45, 0, 0.2, 1) infinite;
+  }
+}
+
+/* Growing vine underline on editorial links */
+.editorial-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.editorial-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -3px;
+  height: 1.5px;
+  background: linear-gradient(90deg, currentColor 0%, rgba(139, 167, 122, 0.6) 100%);
+  transform-origin: left;
+  transform: scaleX(0.3);
+  opacity: 0.6;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.25s ease;
+}
+
+.editorial-link:hover::after,
+.editorial-link:focus-visible::after {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+/* Native accessible range slider styled for MYCELIUM botanical labs (separate vendor blocks) */
+.leaf-range {
+  --slider-track-size: 0.42rem;
+  --slider-thumb-size: 1.15rem;
+  --slider-track-color: rgba(213, 224, 200, 0.25);
+  --slider-fill-color: #8ba77a;
+  --slider-thumb-color: #f3f2e7;
+  appearance: none;
+  inline-size: 100%;
+  block-size: 2.25rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.leaf-range--light {
+  --slider-track-color: rgba(16, 45, 35, 0.16);
+  --slider-fill-color: #477653;
+  --slider-thumb-color: #102d23;
+}
+
+.leaf-range:focus-visible {
+  outline: 2px solid var(--slider-fill-color);
+  outline-offset: 4px;
+}
+
+.leaf-range::-webkit-slider-runnable-track {
+  block-size: var(--slider-track-size);
+  border-radius: 999px;
+  background: linear-gradient(
+    to right,
+    var(--slider-fill-color) var(--slider-pct, 50%),
+    var(--slider-track-color) var(--slider-pct, 50%)
+  );
+}
+
+.leaf-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  margin-block-start: calc(
+    (var(--slider-track-size) - var(--slider-thumb-size)) / 2
+  );
+  border-radius: 50%;
+  border: 2px solid var(--slider-fill-color);
+  background: var(--slider-thumb-color);
+  box-shadow: 0 2px 6px rgba(10, 26, 19, 0.35);
+}
+
+.leaf-range::-moz-range-track {
+  block-size: var(--slider-track-size);
+  border-radius: 999px;
+  background: var(--slider-track-color);
+}
+
+.leaf-range::-moz-range-progress {
+  block-size: var(--slider-track-size);
+  border-radius: 999px;
+  background: var(--slider-fill-color);
+}
+
+.leaf-range::-moz-range-thumb {
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  border-radius: 50%;
+  border: 2px solid var(--slider-fill-color);
+  background: var(--slider-thumb-color);
+  box-shadow: 0 2px 6px rgba(10, 26, 19, 0.35);
+}
+
+@keyframes leaf-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.atp-rotor {
+  transform-box: fill-box;
+  transform-origin: center;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: leaf-spin-slow 7s linear infinite;
+  }
+}
+
+.atp-rotor--paused {
+  animation-play-state: paused;
+}
+
+.atp-rotor--slow {
+  animation-duration: 14s;
+}
+
+@keyframes eco-flow-dash {
+  from {
+    stroke-dashoffset: 28;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.eco-flow-pulse {
+  stroke-dasharray: 8 10;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: eco-flow-dash 1.35s linear infinite;
+  }
+}
+
+.eco-flow-pulse--slow {
+  stroke-dasharray: 6 12;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: eco-flow-dash 2.2s linear infinite;
+  }
+}

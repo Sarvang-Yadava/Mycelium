@@ -1,0 +1,462 @@
+{
+  "updatedAt": "2026-12-26T13:50:36.129Z",
+  "sourceLastSynced": {
+    "kew-powo": "2026-12-26T13:45:00.000Z",
+    "openstax-bio2e": "2026-12-26T13:45:00.000Z",
+    "fao-soils": "2026-12-26T13:45:00.000Z"
+  },
+  "chunks": [
+    {
+      "chunkId": "ext-openstax-photosynthesis-overview",
+      "sourceId": "openstax-bio2e",
+      "sourceName": "OpenStax Biology 2e",
+      "sourceTitle": "8.1 Overview of Photosynthesis",
+      "originalUrl": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+      "text": "Photosynthesis converts solar energy into chemical energy stored in carbohydrate bonds, using carbon dioxide (CO2) and water (H2O) while releasing molecular oxygen (O2) as a byproduct. In vascular land plants it takes place primarily inside mesophyll cells packed with chloroplasts, with CO2 entering and O2/water vapor exiting through regulated stomatal pores flanked by guard cells. Two linked stages cooperate: light-dependent reactions in thylakoid membranes synthesize ATP and NADPH, and the light-independent Calvin cycle in the stroma fixes CO2 into three-carbon sugars (G3P).",
+      "scientificCategory": "photosynthesis",
+      "plantGroups": [
+        "angiosperms",
+        "gymnosperms",
+        "ferns",
+        "bryophytes"
+      ],
+      "atlasIds": [
+        "photosynthesis",
+        "chloroplasts-chlorophyll",
+        "mesophyll-tissues",
+        "stomata-guard-cells"
+      ],
+      "publicationDate": "2018-03-28",
+      "licenseInfo": "Attribution to OpenStax Biology 2e (paraphrased study summary; direct link provided).",
+      "visualHref": "#leaf-lab",
+      "visualLabel": "Open 03 · Living Leaf Lab (Chloroplast & Calvin Cycle)",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-d75963ff"
+    },
+    {
+      "chunkId": "ext-openstax-xylem-cohesion-tension",
+      "sourceId": "openstax-bio2e",
+      "sourceName": "OpenStax Biology 2e",
+      "sourceTitle": "30.5 Transport of Water and Solutes in Plants",
+      "originalUrl": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+      "text": "Xylem transports water and dissolved mineral ions unidirectionally from roots to shoots using passive physical forces described by the cohesion-tension theory. Evaporation of water from moist mesophyll cell walls inside leaves (transpiration) generates negative pressure (tension) that pulls water upward through lignified, dead hollow conduits (tracheids and vessel elements). Hydrogen bonding between water molecules (cohesion) and attraction to polar xylem walls (adhesion) maintain a continuous water column from soil through roots up to the canopy.",
+      "scientificCategory": "physiology",
+      "plantGroups": [
+        "tracheophytes",
+        "angiosperms",
+        "gymnosperms",
+        "ferns"
+      ],
+      "atlasIds": [
+        "xylem-water-transport",
+        "transpiration",
+        "stems",
+        "roots"
+      ],
+      "publicationDate": "2018-03-28",
+      "licenseInfo": "Attribution to OpenStax Biology 2e (paraphrased study summary; direct link provided).",
+      "visualHref": "/evolution",
+      "visualLabel": "Open 06 · Ch. 03 Vascular Tissue Demonstration",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-3b6a270a"
+    },
+    {
+      "chunkId": "ext-openstax-pollen-vs-microspore",
+      "sourceId": "openstax-bio2e",
+      "sourceName": "OpenStax Biology 2e",
+      "sourceTitle": "26.1 Evolution of Seed Plants",
+      "originalUrl": "https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants",
+      "text": "A microspore is a single-celled haploid spore produced by meiosis inside a microsporangium. Through mitotic cell division, that microspore develops into a multicellular haploid male gametophyte enclosed within a tough sporopollenin wall: that mature, dispersed male gametophyte is a pollen grain. Pollen enables seed plants to deliver sperm nuclei directly to an ovule via a pollen tube without requiring standing liquid water for swimming sperm, distinguishing seed plants from mosses and ferns.",
+      "scientificCategory": "reproduction",
+      "plantGroups": [
+        "spermatophytes",
+        "gymnosperms",
+        "angiosperms"
+      ],
+      "atlasIds": [
+        "gymnosperms",
+        "angiosperms",
+        "pollination",
+        "fertilization"
+      ],
+      "publicationDate": "2018-03-28",
+      "licenseInfo": "Attribution to OpenStax Biology 2e (paraphrased study summary; direct link provided).",
+      "visualHref": "/evolution",
+      "visualLabel": "Open 06 · Ch. 05 Seed Revolution",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-4a644b77"
+    },
+    {
+      "chunkId": "ext-openstax-double-fertilization",
+      "sourceId": "openstax-bio2e",
+      "sourceName": "OpenStax Biology 2e",
+      "sourceTitle": "32.1 Reproductive Development and Structure",
+      "originalUrl": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure",
+      "text": "Double fertilization is a signature reproductive process of angiosperms (flowering plants). After a pollen grain lands on a compatible stigma, a pollen tube delivers two haploid sperm cells into the embryo sac inside the ovule. In the first fusion event, one sperm cell fertilizes the haploid egg cell to form a diploid (2n) zygote that develops into the embryo. In the second fusion event, the other sperm cell fuses with two polar nuclei in the central cell to form a typically triploid (3n) primary endosperm nucleus, generating nutrient-rich endosperm tissue to nourish the developing embryo.",
+      "scientificCategory": "reproduction",
+      "plantGroups": [
+        "angiosperms"
+      ],
+      "atlasIds": [
+        "fertilization",
+        "angiosperms",
+        "flowers-fruits-seeds",
+        "seed-formation"
+      ],
+      "publicationDate": "2018-03-28",
+      "licenseInfo": "Attribution to OpenStax Biology 2e (paraphrased study summary; direct link provided).",
+      "visualHref": "/evolution",
+      "visualLabel": "Open 06 · Ch. 06 Flowering Plants & Reproduction",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-484ed760"
+    },
+    {
+      "chunkId": "ext-openstax-fern-reproduction",
+      "sourceId": "openstax-bio2e",
+      "sourceName": "OpenStax Biology 2e",
+      "sourceTitle": "25.4 Seedless Vascular Plants",
+      "originalUrl": "https://openstax.org/books/biology-2e/pages/25-seedless-plants",
+      "text": "Ferns (monilophytes) reproduce without seeds or flowers through alternation of generations with a dominant diploid sporophyte. Clusters of sporangia called sori on the underside of fronds release haploid spores by meiosis. Each wind-dispersed spore can germinate on moist soil into a tiny, independent, photosynthetic heart-shaped gametophyte (prothallus). Flagellated sperm swim through a thin film of surface water from antheridia to fertilize an egg inside an archegonium, producing a new diploid sporophyte frond.",
+      "scientificCategory": "reproduction",
+      "plantGroups": [
+        "ferns",
+        "monilophytes",
+        "seedless-vascular"
+      ],
+      "atlasIds": [
+        "ferns-pteridophytes",
+        "species-dryopteris-expansa"
+      ],
+      "publicationDate": "2018-03-28",
+      "licenseInfo": "Attribution to OpenStax Biology 2e (paraphrased study summary; direct link provided).",
+      "visualHref": "/evolution",
+      "visualLabel": "Open 06 · Ch. 04 Age of Spores (Life Cycle)",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-2df922e0"
+    },
+    {
+      "chunkId": "ext-openstax-gymnosperms-vs-angiosperms",
+      "sourceId": "openstax-bio2e",
+      "sourceName": "OpenStax Biology 2e",
+      "sourceTitle": "26.2–26.3 Gymnosperms and Angiosperms",
+      "originalUrl": "https://openstax.org/books/biology-2e/pages/26-seed-plants",
+      "text": "Both gymnosperms and angiosperms are vascular seed plants (spermatophytes) producing pollen and ovules, yet they differ fundamentally in reproductive enclosure. Gymnosperms ('naked seeds' such as conifers, cycads, and Ginkgo biloba) bear exposed ovules directly on cone scales or specialized stalks without flowers or fruits, and are predominantly wind-pollinated. Angiosperms ('enclosed seeds') protect ovules inside the ovary of a flower, undergo double fertilization forming endosperm, and develop fruits from mature ovaries that promote diverse animal, wind, or water seed dispersal.",
+      "scientificCategory": "evolution",
+      "plantGroups": [
+        "gymnosperms",
+        "angiosperms",
+        "conifers",
+        "cycads",
+        "ginkgo"
+      ],
+      "atlasIds": [
+        "gymnosperms",
+        "angiosperms",
+        "flowers-fruits-seeds",
+        "species-ginkgo-biloba"
+      ],
+      "publicationDate": "2018-03-28",
+      "licenseInfo": "Attribution to OpenStax Biology 2e (paraphrased study summary; direct link provided).",
+      "visualHref": "/evolution",
+      "visualLabel": "Open 06 · Phylogenetic Tree (Spermatophytes)",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-dcbbd140"
+    },
+    {
+      "chunkId": "ext-openstax-mycorrhizae",
+      "sourceId": "openstax-bio2e",
+      "sourceName": "OpenStax Biology 2e",
+      "sourceTitle": "31.1 Nutritional Requirements of Plants (Mycorrhizae)",
+      "originalUrl": "https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants",
+      "text": "Mycorrhizae are mutualistic symbioses between soil fungi and the roots of the majority of vascular plant species. Fungal hyphae greatly increase the effective absorptive surface area of the root system, accessing narrow soil pores to deliver mineral nutrients—especially phosphorus—and water to the host plant, while receiving photosynthetically fixed organic carbon (sugars) in return. Major forms include ectomycorrhizae (sheathing root tips) and arbuscular mycorrhizae (entering root cortical cells to form branching arbuscules).",
+      "scientificCategory": "fungi-mycorrhiza",
+      "plantGroups": [
+        "angiosperms",
+        "gymnosperms",
+        "ferns",
+        "fungi"
+      ],
+      "atlasIds": [
+        "mycorrhizae",
+        "fungal-hyphae",
+        "nutrient-cycling",
+        "roots"
+      ],
+      "publicationDate": "2018-03-28",
+      "licenseInfo": "Attribution to OpenStax Biology 2e (paraphrased study summary; direct link provided).",
+      "visualHref": "#root-network",
+      "visualLabel": "Open 01 · Underground Root & Hyphae Network",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-c4d67380"
+    },
+    {
+      "chunkId": "ext-openstax-plant-health-deficiency",
+      "sourceId": "openstax-bio2e",
+      "sourceName": "OpenStax Biology 2e",
+      "sourceTitle": "31.1 Essential Nutrients and Plant Health",
+      "originalUrl": "https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants",
+      "text": "Plants require essential macronutrients (nitrogen, phosphorus, potassium, calcium, magnesium, sulfur) and micronutrients (such as iron, manganese, zinc) for chlorophyll synthesis, enzyme function, and osmotic balance. Nutrient deficiency symptoms such as chlorosis (leaf yellowing) often indicate soil depletion, pH lock-out, root hypoxia, or pathogen stress—never a single guaranteed diagnosis from appearance alone without testing soil and tissue.",
+      "scientificCategory": "plant-health",
+      "plantGroups": [
+        "angiosperms",
+        "gymnosperms"
+      ],
+      "atlasIds": [
+        "nutrient-cycling",
+        "roots",
+        "photosynthesis"
+      ],
+      "publicationDate": "2018-03-28",
+      "licenseInfo": "Attribution to OpenStax Biology 2e (paraphrased study summary; direct link provided).",
+      "visualHref": "#stratigraphy",
+      "visualLabel": "Open 02 · Soil Horizons & Nutrient Lab",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-50b2d7cc"
+    },
+    {
+      "chunkId": "ext-fao-mangrove-roots",
+      "sourceId": "fao-soils",
+      "sourceName": "FAO Soils Portal & Coastal Ecosystems",
+      "sourceTitle": "Mangrove Ecosystems — Root Adaptations & Blue Carbon Soils",
+      "originalUrl": "https://www.fao.org/soils-portal/en/",
+      "text": "Coastal mangroves inhabit saline, waterlogged, oxygen-poor intertidal soils where typical terrestrial roots would suffocate or collapse. Specialized aerial roots—such as prop/stilt roots in Rhizophora and upward-growing pneumatophores ('breathing roots') in Avicennia and Sonneratia—anchor trees against tides while absorbing atmospheric oxygen through porous lenticels. Salt filtration membranes or leaf salt-excreting glands manage salinity, and slow-decomposing waterlogged mangrove sediments store large stocks of coastal 'blue carbon'.",
+      "scientificCategory": "adaptations",
+      "plantGroups": [
+        "mangroves",
+        "angiosperms",
+        "coastal-halophytes"
+      ],
+      "atlasIds": [
+        "mangrove-ecosystems",
+        "extreme-adaptations",
+        "wetlands",
+        "roots"
+      ],
+      "publicationDate": "2024-01-15",
+      "licenseInfo": "FAO open-access educational summary (attribute Food and Agriculture Organization of the United Nations).",
+      "visualHref": "#survival-lab",
+      "visualLabel": "Open 04 · Plant Survival Lab (Mangrove Coast)",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-a53454ba"
+    },
+    {
+      "chunkId": "ext-fao-soil-organic-matter-health",
+      "sourceId": "fao-soils",
+      "sourceName": "FAO Soils Portal",
+      "sourceTitle": "Soil Biodiversity, Organic Carbon & Erosion Protection",
+      "originalUrl": "https://www.fao.org/soils-portal/en/",
+      "text": "Soil is a living matrix composed of mineral particles (sand, silt, clay), organic matter (humus and decomposing residues), water, and pore air. Living plant roots and soil organisms—including fungi, bacteria, earthworms, and arthropods—bind mineral particles into stable aggregates that increase water infiltration, resist wind and water erosion, and store soil organic carbon. Bare, tilled, or compacted soils rapidly lose protective topsoil (A horizon) and biological diversity.",
+      "scientificCategory": "soil-science",
+      "plantGroups": [
+        "roots",
+        "fungi",
+        "grasses",
+        "trees"
+      ],
+      "atlasIds": [
+        "soil-horizons",
+        "soil-biodiversity",
+        "wind-erosion",
+        "decomposers"
+      ],
+      "publicationDate": "2024-06-01",
+      "licenseInfo": "FAO open-access educational summary (attribute Food and Agriculture Organization of the United Nations).",
+      "visualHref": "#stratigraphy",
+      "visualLabel": "Open 02 · Soil Profile, Texture & Erosion Labs",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-867ed80c"
+    },
+    {
+      "chunkId": "ext-fao-mycorrhiza-soil-aggregation",
+      "sourceId": "fao-soils",
+      "sourceName": "FAO Soils Portal",
+      "sourceTitle": "Role of Soil Fungi and Mycorrhizae in Aggregate Stability",
+      "originalUrl": "https://www.fao.org/soils-portal/en/",
+      "text": "In soil science, mycorrhizal fungi contribute not only to plant mineral nutrition but also to physical soil architecture. Hyphal networks entangle mineral grains and organic fragments into macro-aggregates, improving soil aeration, water retention, and resilience against erosion. However, scientists distinguish well-documented nutrient-for-carbon symbiosis and aggregation from overstated metaphors claiming intentional tree-to-tree communication across forests.",
+      "scientificCategory": "fungi-mycorrhiza",
+      "plantGroups": [
+        "fungi",
+        "angiosperms",
+        "gymnosperms"
+      ],
+      "atlasIds": [
+        "mycorrhizae",
+        "fungal-hyphae",
+        "soil-biodiversity",
+        "nutrient-cycling"
+      ],
+      "publicationDate": "2024-06-01",
+      "licenseInfo": "FAO open-access educational summary (attribute Food and Agriculture Organization of the United Nations).",
+      "visualHref": "#root-network",
+      "visualLabel": "Open 01 · Underground Root & Mycorrhizal Explorer",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-889ecdbe"
+    },
+    {
+      "chunkId": "ext-kew-powo-rhizophora-mangrove",
+      "sourceId": "kew-powo",
+      "sourceName": "Plants of the World Online (Kew)",
+      "sourceTitle": "Rhizophora L. — Accepted Genus & Native Intertidal Distribution",
+      "originalUrl": "https://powo.science.kew.org/",
+      "text": "In the World Checklist of Vascular Plants (WCVP) served by Royal Botanic Gardens, Kew (POWO), Rhizophora (family Rhizophoraceae) is an accepted pantropical genus of coastal mangrove trees and shrubs adapted to tidal estuaries and saline mudflats. Characteristic arching stilt roots stabilize the stem above fluctuating brackish water and supply oxygen to submerged root tissues.",
+      "scientificCategory": "taxonomy",
+      "plantGroups": [
+        "angiosperms",
+        "mangroves",
+        "Rhizophoraceae"
+      ],
+      "atlasIds": [
+        "mangrove-ecosystems",
+        "extreme-adaptations",
+        "wetlands"
+      ],
+      "publicationDate": "2025-01-01",
+      "licenseInfo": "Data attributed to Royal Botanic Gardens, Kew — Plants of the World Online (WCVP/IPNI).",
+      "visualHref": "#survival-lab",
+      "visualLabel": "Open 04 · Plant Survival Lab (Mangrove Coast)",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-75fa98ca"
+    },
+    {
+      "chunkId": "ext-kew-powo-ginkgo-biloba",
+      "sourceId": "kew-powo",
+      "sourceName": "Plants of the World Online (Kew)",
+      "sourceTitle": "Ginkgo biloba L. — Accepted Taxon (Ginkgoaceae)",
+      "originalUrl": "https://powo.science.kew.org/",
+      "text": "Ginkgo biloba L. (family Ginkgoaceae) is the sole living species of its ancient gymnosperm division, accepted in Kew's Plants of the World Online (POWO) with native wild range in south-eastern China and widespread cultivation worldwide. Unlike flowering angiosperms, it produces naked fleshy-coated ovules on short shoots and flagellated sperm delivered via a pollen tube, representing a striking example of evolutionary persistence rather than an ancestral 'primitive' plant.",
+      "scientificCategory": "taxonomy",
+      "plantGroups": [
+        "gymnosperms",
+        "Ginkgoaceae"
+      ],
+      "atlasIds": [
+        "species-ginkgo-biloba",
+        "gymnosperms",
+        "plant-biodiversity"
+      ],
+      "publicationDate": "2025-01-01",
+      "licenseInfo": "Data attributed to Royal Botanic Gardens, Kew — Plants of the World Online (WCVP/IPNI).",
+      "visualHref": "/evolution",
+      "visualLabel": "Open 06 · Phylogenetic Tree (Cycads & Ginkgo)",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-77f9419a"
+    },
+    {
+      "chunkId": "ext-kew-powo-dryopteris-fern",
+      "sourceId": "kew-powo",
+      "sourceName": "Plants of the World Online (Kew)",
+      "sourceTitle": "Dryopteris expansa (C.Presl) Fraser-Jenk. & Jermy — Accepted Taxon",
+      "originalUrl": "https://powo.science.kew.org/",
+      "text": "Dryopteris expansa (family Polypodiaceae / Dryopteridaceae sensu lato depending on classification) is an accepted circumpolar temperate woodland fern recorded in Kew's Plants of the World Online (POWO). Like other leptosporangiate ferns, it reproduces exclusively via wind-dispersed haploid spores produced in discrete sori along its finely divided fronds rather than producing pollen or seeds.",
+      "scientificCategory": "taxonomy",
+      "plantGroups": [
+        "ferns",
+        "monilophytes"
+      ],
+      "atlasIds": [
+        "species-dryopteris-expansa",
+        "ferns-pteridophytes"
+      ],
+      "publicationDate": "2025-01-01",
+      "licenseInfo": "Data attributed to Royal Botanic Gardens, Kew — Plants of the World Online (WCVP/IPNI).",
+      "visualHref": "/evolution",
+      "visualLabel": "Open 06 · Ch. 04 Spore-Bearing Ferns",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-3703d5b3"
+    },
+    {
+      "chunkId": "ext-kew-powo-pinus-longaeva",
+      "sourceId": "kew-powo",
+      "sourceName": "Plants of the World Online (Kew)",
+      "sourceTitle": "Pinus longaeva D.K.Bailey — Great Basin Bristlecone Pine",
+      "originalUrl": "https://powo.science.kew.org/",
+      "text": "Accepted in Kew's Plants of the World Online (POWO), Pinus longaeva D.K.Bailey (family Pinaceae) is a high-elevation gymnosperm native to arid alpine dolomitic slopes of California, Nevada, and Utah. Dense resinous wood, persistent needles, and slow growth contribute to extreme longevity measured in thousands of years. Conifers represent one of the major living gymnosperm lineages alongside cycads, Ginkgo, and gnetophytes.",
+      "scientificCategory": "taxonomy",
+      "plantGroups": [
+        "gymnosperms",
+        "conifers",
+        "Pinaceae"
+      ],
+      "atlasIds": [
+        "species-pinus-longaeva",
+        "gymnosperms"
+      ],
+      "publicationDate": "2025-01-01",
+      "licenseInfo": "Data attributed to Royal Botanic Gardens, Kew — Plants of the World Online (WCVP/IPNI).",
+      "visualHref": "/evolution",
+      "visualLabel": "Open 06 · Ch. 05 Seed Plants & Conifers",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-6781dea0"
+    },
+    {
+      "chunkId": "ext-kew-powo-dionaea-muscipula",
+      "sourceId": "kew-powo",
+      "sourceName": "Plants of the World Online (Kew)",
+      "sourceTitle": "Dionaea muscipula J.Ellis — Accepted Angiosperm Taxon",
+      "originalUrl": "https://powo.science.kew.org/",
+      "text": "Accepted in Kew's POWO checklist, Dionaea muscipula (Venus flytrap, family Droseraceae) is a flowering angiosperm native to nutrient-poor acidic bogs of North and South Carolina. Its snap-traps are modified leaves that supplement scarce soil nitrogen and phosphorus by digesting captured insects—illustrating evolutionary convergence on nutrient scarcity while still relying on photosynthesis for carbon.",
+      "scientificCategory": "biodiversity",
+      "plantGroups": [
+        "angiosperms",
+        "carnivorous-plants",
+        "Droseraceae"
+      ],
+      "atlasIds": [
+        "species-dionaea-muscipula",
+        "carnivorous-plants",
+        "extreme-adaptations"
+      ],
+      "publicationDate": "2025-01-01",
+      "licenseInfo": "Data attributed to Royal Botanic Gardens, Kew — Plants of the World Online (WCVP/IPNI).",
+      "visualHref": "#survival-lab",
+      "visualLabel": "Open 04 · Plant Survival Lab (Adaptations)",
+      "provenance": "external",
+      "retrievedAt": "2026-12-26T13:45:00.000Z",
+      "contentHash": "fnv1a-398c32ed"
+    }
+  ],
+  "logs": [
+    {
+      "sourceId": "kew-powo",
+      "attemptedAt": "2026-12-26T13:50:36.129Z",
+      "status": "fallback-cache",
+      "addedChunks": 0,
+      "updatedChunks": 0,
+      "duplicateChunks": 0,
+      "note": "Live Kew POWO lookup unavailable (HTTP 403); preserved previously indexed citations safely."
+    },
+    {
+      "sourceId": "openstax-bio2e",
+      "attemptedAt": "2026-12-26T13:50:36.129Z",
+      "status": "skipped-manual",
+      "addedChunks": 0,
+      "updatedChunks": 0,
+      "duplicateChunks": 0,
+      "note": "OpenStax uses manual-import per licensing/API docs; preserved 8 curated chunk(s)."
+    },
+    {
+      "sourceId": "fao-soils",
+      "attemptedAt": "2026-12-26T13:50:36.129Z",
+      "status": "skipped-manual",
+      "addedChunks": 0,
+      "updatedChunks": 0,
+      "duplicateChunks": 0,
+      "note": "FAO Soils uses manual-import per licensing/API docs; preserved 3 curated chunk(s)."
+    }
+  ]
+}

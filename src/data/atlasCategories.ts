@@ -1,0 +1,236 @@
+export interface AtlasCategoryDef {
+  id: string;
+  index: string;
+  title: string;
+  shortTitle: string;
+  description: string;
+  symbol: "algae" | "land" | "vascular" | "spore" | "seed" | "flower" | "diversity" | "adapt" | "soil" | "light" | "anatomy" | "eco";
+  entryIds: string[];
+  chapterHref?: string;
+  chapterLabel?: string;
+}
+
+/**
+ * 12 compact Atlas Array indices referencing existing validated topic IDs
+ * from src/content/ (ALL_TOPICS) — zero duplicated knowledge data.
+ */
+export const ATLAS_CATEGORIES: AtlasCategoryDef[] = [
+  {
+    id: "origins",
+    index: "01",
+    title: "Plant Origins",
+    shortTitle: "Origins",
+    description: "Photosynthetic pigment heritage, early bryophytes, and damp ancestral habitats.",
+    symbol: "algae",
+    entryIds: [
+      "chloroplasts-chlorophyll",
+      "mosses-bryophytes",
+      "species-sphagnum-magellanicum",
+      "wetlands",
+    ],
+    chapterHref: "/evolution",
+    chapterLabel: "Ch. 01 · Before the Forests",
+  },
+  {
+    id: "land",
+    index: "02",
+    title: "Land Colonisation",
+    shortTitle: "Land Life",
+    description: "Cuticles, stomata, roots, and early fungal symbioses supporting life out of water.",
+    symbol: "land",
+    entryIds: [
+      "mosses-bryophytes",
+      "roots",
+      "stomata-guard-cells",
+      "leaves",
+      "mycorrhizae",
+    ],
+    chapterHref: "/evolution",
+    chapterLabel: "Ch. 02 · First Green on Land",
+  },
+  {
+    id: "vascular",
+    index: "03",
+    title: "Vascular Systems",
+    shortTitle: "Vascular",
+    description: "Internal xylem and phloem conduits enabling tall upright transport and support.",
+    symbol: "vascular",
+    entryIds: [
+      "stems",
+      "plant-tissues",
+      "xylem-water-transport",
+      "phloem-translocation",
+      "transpiration",
+    ],
+    chapterHref: "/evolution",
+    chapterLabel: "Ch. 03 · Vascular Rise",
+  },
+  {
+    id: "spores",
+    index: "04",
+    title: "Spore Plants",
+    shortTitle: "Spores",
+    description: "Seedless vascular ferns and bryophyte cushions dispersing microscopic spores.",
+    symbol: "spore",
+    entryIds: [
+      "ferns-pteridophytes",
+      "species-dryopteris-expansa",
+      "mosses-bryophytes",
+      "species-sphagnum-magellanicum",
+    ],
+    chapterHref: "/evolution",
+    chapterLabel: "Ch. 04 · Age of Spores",
+  },
+  {
+    id: "seeds",
+    index: "05",
+    title: "Seed Plants",
+    shortTitle: "Seeds",
+    description: "Dormant embryos, seed coats, conifers, Ginkgo, and ancient gymnosperm lineages.",
+    symbol: "seed",
+    entryIds: [
+      "gymnosperms",
+      "seed-formation",
+      "germination",
+      "species-ginkgo-biloba",
+      "species-pinus-longaeva",
+      "species-wollemia-nobilis",
+      "species-sequoia-sempervirens",
+    ],
+    chapterHref: "/evolution",
+    chapterLabel: "Ch. 05 · Seed Revolution",
+  },
+  {
+    id: "flowers",
+    index: "06",
+    title: "Flowering Plants",
+    shortTitle: "Flowers",
+    description: "Angiosperm blossoms, pollination syndromes, double fertilization, fruits, and dispersal.",
+    symbol: "flower",
+    entryIds: [
+      "angiosperms",
+      "flowers-fruits-seeds",
+      "pollination",
+      "fertilization",
+      "seed-dispersal",
+      "species-rafflesia-arnoldii",
+    ],
+    chapterHref: "/evolution",
+    chapterLabel: "Ch. 06 · Flowering Story",
+  },
+  {
+    id: "diversity",
+    index: "07",
+    title: "Plant Diversity",
+    shortTitle: "Diversity",
+    description: "Extraordinary specialists from carnivorous traps to coastal seagrasses.",
+    symbol: "diversity",
+    entryIds: [
+      "plant-biodiversity",
+      "carnivorous-plants",
+      "species-dionaea-muscipula",
+      "species-welwitschia-mirabilis",
+      "species-zostera-marina",
+    ],
+    chapterHref: "/evolution",
+    chapterLabel: "Ch. 07 · Living Green World",
+  },
+  {
+    id: "adaptations",
+    index: "08",
+    title: "Plant Adaptations",
+    shortTitle: "Adaptations",
+    description: "How plants respond to drought, salinity, cold winds, and shifting light.",
+    symbol: "adapt",
+    entryIds: [
+      "extreme-adaptations",
+      "c3-c4-cam-pathways",
+      "deserts",
+      "arctic-tundra",
+      "mangrove-ecosystems",
+      "plant-hormones",
+    ],
+    chapterHref: "#survival-lab",
+    chapterLabel: "04 · Plant Survival Lab",
+  },
+  {
+    id: "soil",
+    index: "09",
+    title: "Soil Ecology",
+    shortTitle: "Soil Life",
+    description: "Mycorrhizae, fungal hyphae, decomposition, horizons, and rhizosphere chemistry.",
+    symbol: "soil",
+    entryIds: [
+      "soil-horizons",
+      "soil-biodiversity",
+      "decomposers",
+      "fungal-hyphae",
+      "nutrient-cycling",
+      "root-nodules",
+      "root-systems",
+      "wind-erosion",
+    ],
+    chapterHref: "#stratigraphy",
+    chapterLabel: "02 · Soil Laboratory",
+  },
+  {
+    id: "photosynthesis",
+    index: "10",
+    title: "Photosynthesis",
+    shortTitle: "Light Lab",
+    description: "Capturing photons across mesophyll tissues, thylakoids, and the Calvin cycle.",
+    symbol: "light",
+    entryIds: [
+      "photosynthesis",
+      "light-dependent-reactions",
+      "calvin-cycle",
+      "limiting-factors",
+      "mesophyll-tissues",
+      "cellular-respiration",
+    ],
+    chapterHref: "#leaf-lab",
+    chapterLabel: "03 · Living Leaf Lab",
+  },
+  {
+    id: "anatomy",
+    index: "11",
+    title: "Plant Anatomy",
+    shortTitle: "Anatomy",
+    description: "Organs, cellular tissues, and structures connecting soil uptake to foliage.",
+    symbol: "anatomy",
+    entryIds: [
+      "roots",
+      "stems",
+      "leaves",
+      "plant-tissues",
+      "flowers-fruits-seeds",
+      "mesophyll-tissues",
+    ],
+    chapterHref: "#prologue",
+    chapterLabel: "00 · Herbarium Plate",
+  },
+  {
+    id: "ecosystems",
+    index: "12",
+    title: "Ecosystems",
+    shortTitle: "Ecosystems",
+    description: "Forests, grasslands, succession, conservation, and restoring living landscapes.",
+    symbol: "eco",
+    entryIds: [
+      "forests",
+      "grasslands",
+      "wetlands",
+      "deserts",
+      "ecological-succession",
+      "habitat-restoration",
+      "reforestation",
+      "invasive-species",
+    ],
+    chapterHref: "/ecosystem",
+    chapterLabel: "05 · Ecosystem Simulator",
+  },
+];
+
+export function findCategoryForTopic(topicId: string): AtlasCategoryDef | undefined {
+  return ATLAS_CATEGORIES.find((c) => c.entryIds.includes(topicId));
+}
