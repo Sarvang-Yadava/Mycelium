@@ -28,11 +28,11 @@ export function SiteHeader() {
       const y = window.scrollY;
       setScrolled(y > 32);
 
-      // Hide header when scrolling UP; reveal it only when scrolling DOWN (or at very top)
+      // Hide header when scrolling DOWN; reveal it when scrolling UP (or at very top)
       if (y <= 40) {
         setHeaderHidden(false);
       } else if (Math.abs(y - lastY) > 6) {
-        setHeaderHidden(y < lastY);
+        setHeaderHidden(y > lastY);
       }
       lastY = y;
 
