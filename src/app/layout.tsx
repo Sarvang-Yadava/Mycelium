@@ -51,6 +51,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: "#102d23",
+  colorScheme: "dark light",
   width: "device-width",
   initialScale: 1,
 };
@@ -67,6 +68,8 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
+        {/* Official opt-out signals telling Chrome Auto Dark / Dark Reader not to invert our botanical palette */}
+        <meta name="darkreader-lock" />
         {/* Synchronously arm the warm-ivory intro shield before first paint so no page glimpse ever flashes */}
         <script
           dangerouslySetInnerHTML={{

@@ -85,7 +85,8 @@
 
 @layer base {
   html {
-    background-color: var(--botanical-cream);
+    color-scheme: dark light;
+    background-color: #0b2019;
     color: var(--ink-primary);
     scroll-padding-top: 5.5rem;
     overflow-x: clip;
@@ -213,8 +214,64 @@ html[data-intro-pending="1"]::before {
   );
 }
 
-/* Light botanical journal chapter variant (optional reader appearance) */
+/* Distinct section identities — explicit color-scheme prevents browser Auto Dark double-inversion */
+.section-underground-black {
+  color-scheme: dark;
+  background: linear-gradient(180deg, #040403 0%, #090907 52%, #050504 100%);
+}
+
+.section-sand-yellow {
+  color-scheme: dark;
+  background: linear-gradient(180deg, #2d2312 0%, #3d3017 48%, #281f10 100%);
+}
+.section-sand-yellow-light {
+  color-scheme: light;
+  background: linear-gradient(180deg, #f7efd7 0%, #f0e3bd 50%, #f5ebd0 100%);
+}
+
+.section-leaf-green {
+  color-scheme: dark;
+  background: linear-gradient(180deg, #1f4c34 0%, #2b6645 48%, #1e4731 100%);
+}
+.section-leaf-green-light {
+  color-scheme: light;
+  background: linear-gradient(180deg, #e7f5e1 0%, #d9edd2 52%, #e4f3df 100%);
+}
+
+.section-survival-green {
+  color-scheme: dark;
+  background: linear-gradient(180deg, #061810 0%, #0a2419 50%, #05130d 100%);
+}
+
+.section-ecosystem-blue {
+  color-scheme: dark;
+  background: linear-gradient(180deg, #07192b 0%, #0d2b47 50%, #061524 100%);
+}
+.section-ecosystem-blue-light {
+  color-scheme: light;
+  background: linear-gradient(180deg, #e6f0f8 0%, #d8e7f4 52%, #e4eef7 100%);
+}
+
+.section-evolution-brown {
+  color-scheme: dark;
+  background: linear-gradient(180deg, #1f140c 0%, #2f1f14 50%, #170e08 100%);
+}
+.section-evolution-brown-light {
+  color-scheme: light;
+  background: linear-gradient(180deg, #f2e6d8 0%, #e7d6c1 52%, #efe2d2 100%);
+}
+
+.section-atlas-black {
+  color-scheme: dark;
+  background-color: #050505;
+}
+.section-atlas-white {
+  color-scheme: light;
+  background-color: #ffffff;
+}
+
 .journal-chapter-surface {
+  color-scheme: light;
   background: linear-gradient(
     180deg,
     #dce6d1 0%,
@@ -226,6 +283,7 @@ html[data-intro-pending="1"]::before {
 
 /* Complete dark obsidian-brown surface for soil/earthy chapters in Night Mode */
 .earth-black-surface {
+  color-scheme: dark;
   background: linear-gradient(
     180deg,
     #090705 0%,
@@ -236,56 +294,13 @@ html[data-intro-pending="1"]::before {
 
 /* Deep forest dark green surface for leafy/canopy chapters in Night Mode */
 .forest-night-surface {
+  color-scheme: dark;
   background: linear-gradient(
     180deg,
     #071711 0%,
     #0b2219 48%,
     #06140f 100%
   );
-}
-
-/* Distinct section identities requested by user */
-.section-underground-black {
-  background: linear-gradient(180deg, #040403 0%, #090907 52%, #050504 100%);
-}
-
-.section-sand-yellow {
-  background: linear-gradient(180deg, #2d2312 0%, #3d3017 48%, #281f10 100%);
-}
-.section-sand-yellow-light {
-  background: linear-gradient(180deg, #f7efd7 0%, #f0e3bd 50%, #f5ebd0 100%);
-}
-
-.section-leaf-green {
-  background: linear-gradient(180deg, #1f4c34 0%, #2b6645 48%, #1e4731 100%);
-}
-.section-leaf-green-light {
-  background: linear-gradient(180deg, #e7f5e1 0%, #d9edd2 52%, #e4f3df 100%);
-}
-
-.section-survival-green {
-  background: linear-gradient(180deg, #061810 0%, #0a2419 50%, #05130d 100%);
-}
-
-.section-ecosystem-blue {
-  background: linear-gradient(180deg, #07192b 0%, #0d2b47 50%, #061524 100%);
-}
-.section-ecosystem-blue-light {
-  background: linear-gradient(180deg, #e6f0f8 0%, #d8e7f4 52%, #e4eef7 100%);
-}
-
-.section-evolution-brown {
-  background: linear-gradient(180deg, #1f140c 0%, #2f1f14 50%, #170e08 100%);
-}
-.section-evolution-brown-light {
-  background: linear-gradient(180deg, #f2e6d8 0%, #e7d6c1 52%, #efe2d2 100%);
-}
-
-.section-atlas-black {
-  background-color: #050505;
-}
-.section-atlas-white {
-  background-color: #ffffff;
 }
 
 /* Smooth organic floating leaf crossing section boundaries */
