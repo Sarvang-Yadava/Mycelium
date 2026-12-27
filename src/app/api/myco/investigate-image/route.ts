@@ -133,23 +133,25 @@ export async function POST(req: Request) {
 
     // Verify EVERY candidate name against Kew's official local 1.45M WCVP SQLite database!
     const confirmedInfo: string[] = [];
-    const verifiedMatches = (parsed.possibleMatches ?? []).slice(0, 3).map((m) => {
-      const wcvpHit = lookupWcvpTaxa(m.suggestedName, 1)[0];
-      if (wcvpHit) {
-        confirmedInfo.push(
-          `WCVP check: "${wcvpHit.taxonName}" is ${wcvpHit.taxonStatus} in family ${wcvpHit.family}${wcvpHit.acceptedName ? ` (accepted as ${wcvpHit.acceptedName})` : ""}.`
-        );
-      }
-      return {
-        suggestedName: m.suggestedName,
-        confidence: (m.confidence === "moderate" ? "moderate" : "low") as "low" | "moderate",
-        reasoning: m.reasoning,
-        wcvpVerified: Boolean(wcvpHit),
-        wcvpStatus: wcvpHit?.taxonStatus,
-        family: wcvpHit?.family,
-        powoUrl: wcvpHit?.powoUrl,
-      };
-    });
+    const verifiedMatches = await Promise.all(
+      (parsed.possibleMatches ?? []).slice(0, 3).map(async (m) => {
+        const wcvpHit = (await lookupWcvpTaxa(m.suggestedName, 1))[0];
+        if (wcvpHit) {
+          confirmedInfo.push(
+            `WCVP check: "${wcvpHit.taxonName}" is ${wcvpHit.taxonStatus} in family ${wcvpHit.family}${wcvpHit.acceptedName ? ` (accepted as ${wcvpHit.acceptedName})` : ""}.`
+          );
+        }
+        return {
+          suggestedName: m.suggestedName,
+          confidence: (m.confidence === "moderate" ? "moderate" : "low") as "low" | "moderate",
+          reasoning: m.reasoning,
+          wcvpVerified: Boolean(wcvpHit),
+          wcvpStatus: wcvpHit?.taxonStatus,
+          family: wcvpHit?.family,
+          powoUrl: wcvpHit?.powoUrl,
+        };
+      })
+    );
 
     const payload: ImageInvestigationResult = {
       supported: true,

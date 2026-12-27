@@ -6,12 +6,12 @@ export async function GET(req: Request) {
   const q = searchParams.get("q")?.trim() ?? "";
 
   if (!q) {
-    return NextResponse.json({ stats: getWcvpStats(), results: [] });
+    return NextResponse.json({ stats: await getWcvpStats(), results: [] });
   }
 
   const limitRaw = Number(searchParams.get("limit") ?? "6");
   const limit = Number.isFinite(limitRaw) ? Math.min(20, Math.max(1, limitRaw)) : 6;
-  const results = lookupWcvpTaxa(q, limit);
+  const results = await lookupWcvpTaxa(q, limit);
   return NextResponse.json({
     query: q,
     count: results.length,

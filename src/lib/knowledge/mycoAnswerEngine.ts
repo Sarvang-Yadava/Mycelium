@@ -226,7 +226,7 @@ export async function answerMycoQuestion(
 
   // Run hybrid retrieval across Atlas + External chunks + local 1.45M Kew WCVP SQLite index
   const retrieval = retrieveHybridEvidence(question, 6);
-  const wcvpMatches = looksOffTopic ? [] : extractAndLookupWcvpFromQuestion(question);
+  const wcvpMatches = looksOffTopic ? [] : await extractAndLookupWcvpFromQuestion(question);
   const wcvpItems = wcvpMatches.map(wcvpToEvidenceItem);
 
   const hasWcvpHit = wcvpItems.length > 0;

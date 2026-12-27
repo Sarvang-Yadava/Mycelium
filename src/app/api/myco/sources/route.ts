@@ -7,7 +7,7 @@ import { getWcvpStats } from "@/lib/knowledge/wcvpLookup";
 
 export async function GET() {
   const state = loadSyncState();
-  const wcvp = getWcvpStats();
+  const wcvp = await getWcvpStats();
   const countsBySource: Record<string, number> = {
     "mycelium-atlas": ALL_TOPICS.length,
   };
