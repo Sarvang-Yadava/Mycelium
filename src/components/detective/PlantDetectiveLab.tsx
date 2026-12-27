@@ -127,7 +127,7 @@ export function PlantDetectiveLab() {
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
             <p className="font-mono text-[0.7rem] tracking-[0.2em] text-[#ffd166] uppercase">
-              Phase 02 · Multimodal Vision + Kew WCVP Check
+              Multimodal Vision + Kew WCVP Check
             </p>
             <h3 className="mt-1 font-serif text-[clamp(1.65rem,1.3rem+1.1vw,2.25rem)] text-white">
               Photo-Assisted Investigation
@@ -278,7 +278,7 @@ export function PlantDetectiveLab() {
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
               <p className="font-mono text-[0.7rem] tracking-[0.2em] text-[#b8f2b0] uppercase">
-                Phase 01 · Observable Characteristics
+                Observable Characteristics
               </p>
               <h3 className="mt-1 font-serif text-[clamp(1.65rem,1.3rem+1.1vw,2.25rem)] text-white">
                 Select Visible Plant Traits

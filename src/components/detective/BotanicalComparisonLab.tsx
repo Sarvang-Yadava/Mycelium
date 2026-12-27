@@ -54,7 +54,7 @@ export function BotanicalComparisonLab() {
     <div className="space-y-10">
       <div className="space-y-3">
         <p className="font-mono text-[0.7rem] tracking-[0.2em] text-[#b8f2b0] uppercase">
-          Phase 03 · Comparative Morphology &amp; Function
+          Comparative Morphology &amp; Function
         </p>
         <h3 className="font-serif text-[clamp(1.65rem,1.3rem+1.1vw,2.25rem)] text-white">
           Botanical Comparison Lab

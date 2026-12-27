@@ -115,9 +115,6 @@ export function BotanicalDnaInterlude() {
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_28%_45%,rgba(7,9,7,0.72)_0%,rgba(7,9,7,0.34)_48%,rgba(7,9,7,0.76)_100%)]"
           />
-          <p className="pointer-events-none absolute right-6 bottom-6 hidden font-mono text-[0.62rem] tracking-[0.18em] text-[#e6d29e]/65 uppercase sm:block">
-            Move cursor or drag across the helix to disperse
-          </p>
         </div>
 
         {/* Scrolling Editorial Copy Floating Cleanly Over the Sticky DNA Canvas */}
@@ -212,9 +209,6 @@ export function BotanicalDnaInterlude() {
           <h3 className="max-w-xl font-serif text-[clamp(2.5rem,1.9rem+2.6vw,4.4rem)] leading-[1.08] font-light text-[#f7f4eb]">
             Designed around a single seed.
           </h3>
-          <p className="mt-4 font-mono text-[0.72rem] tracking-[0.2em] text-[#e6d29e] uppercase">
-            Scroll downward to cross the soil line
-          </p>
         </div>
       </div>
 

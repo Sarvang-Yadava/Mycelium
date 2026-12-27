@@ -99,9 +99,9 @@ export function ChapterDrawer({
 
             <div className="flex-1 px-6 py-6 sm:px-10 sm:py-8">
               <p className="mb-8 max-w-[54ch] text-sm leading-relaxed text-ink-secondary">
-                Mycelium is organized as an unfolding botanical monograph.
-                Milestone I establishes the Prologue and the opening threshold
-                into Chapter I; subsequent chapters will be released in sequence.
+                Mycelium is organized as an unfolding botanical monograph —
+                from ancient aquatic origins and soil symbiosis to photosynthesis,
+                ecosystems, and interactive species investigation.
               </p>
 
               <ol className="divide-y divide-ivory-300 border-t border-b border-ivory-300">
@@ -192,7 +192,7 @@ export function ChapterDrawer({
 
             <div className="border-t border-ivory-300 bg-ivory-200/60 px-6 py-5 sm:px-10">
               <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-[0.68rem] tracking-[0.14em] text-ink-muted uppercase">
-                <span>Edition I · Milestone 01</span>
+                <span>Edition I · Complete Monograph</span>
                 <span>Peer-Reviewed Botanical Framing</span>
               </div>
             </div>

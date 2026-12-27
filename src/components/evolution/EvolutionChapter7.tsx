@@ -234,7 +234,7 @@ export function EvolutionChapter7({
         {visitedChapters.size >= 6 && (
           <p className="inline-flex items-center gap-2 font-mono text-[0.72rem] text-[#8de06e] uppercase">
             <CheckCircle2 className="h-4 w-4" />
-            <span>Journey Milestone Logged: From ancient freshwater pools to the living green world!</span>
+            <span>From ancient freshwater pools to the living green world.</span>
           </p>
         )}
       </div>

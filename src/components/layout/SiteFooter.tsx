@@ -190,21 +190,18 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-wrap items-end justify-between gap-4 border-t border-ivory-50/10 pt-6 font-mono text-[0.75rem] tracking-[0.14em] text-[#a6b2a4] uppercase">
+        <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-ivory-50/10 pt-6 font-mono text-[0.75rem] tracking-[0.14em] text-[#a6b2a4] uppercase">
           <span>Botanical Editorial Edition · Vol. I</span>
-          <div className="flex items-center gap-4">
-            <BotanicalSpecimenUnit
-              src="/images/units/amico-cat.svg"
-              alt="Resting conservatory cat illustration"
-              title="Conservatory Cat — keeper of quiet roots"
-              width={56}
-              height={64}
-              tone="dark"
-              motionKind="float"
-              shape="circle"
-            />
-            <span>The Green Timeline Complete · Tree + Ch. 01–07</span>
-          </div>
+          <BotanicalSpecimenUnit
+            src="/images/units/amico-cat.svg"
+            alt="Resting conservatory cat illustration"
+            title="Conservatory Cat — keeper of quiet roots"
+            width={56}
+            height={64}
+            tone="dark"
+            motionKind="float"
+            shape="circle"
+          />
         </div>
       </div>
     </footer>

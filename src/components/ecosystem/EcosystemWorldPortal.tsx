@@ -261,7 +261,7 @@ export function EcosystemWorldPortal({ tone = "dark" }: EcosystemWorldPortalProp
                   fontFamily="IBM Plex Mono, monospace"
                   letterSpacing="1.4"
                 >
-                  CLICK TO ENTER
+                  EXPLORE
                 </text>
               </g>
             </svg>

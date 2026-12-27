@@ -286,9 +286,8 @@ export function KnowledgeExplorer({ tone = "dark" }: { tone?: SectionTone }) {
                   isDark ? "text-neutral-300" : "text-neutral-700"
                 }`}
               >
-                A single indexed line of knowledge boxes. Hover any square to lift
-                and inspect it — click to detach it, strike and shatter the array,
-                and unfold its linked knowledge trail.
+                Twelve connected domains spanning origins, physiology, soil
+                ecology, evolution, and living ecosystems.
               </p>
             </BotanicalFlowerReveal>
           </div>
@@ -337,7 +336,7 @@ export function KnowledgeExplorer({ tone = "dark" }: { tone?: SectionTone }) {
                   <span>
                     {hoveredCat
                       ? `${hoveredCat.index} · ${hoveredCat.entryIds.length} Entries`
-                      : "Hover to pop out · Click to strike & expand"}
+                      : `${ATLAS_CATEGORIES.length} Collections`}
                   </span>
                 </div>
 
@@ -474,11 +473,9 @@ export function KnowledgeExplorer({ tone = "dark" }: { tone?: SectionTone }) {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
-                        className={`font-serif text-[1.02rem] italic ${
-                          isDark ? "text-neutral-500" : "text-neutral-500"
-                        }`}
+                        className="font-serif text-[1.02rem] italic text-neutral-500"
                       >
-                        Move across any square in the array to preview its botanical domain, or click to shatter the row and expand its contents.
+                        Twelve interconnected botanical collections.
                       </motion.p>
                     )}
                   </AnimatePresence>

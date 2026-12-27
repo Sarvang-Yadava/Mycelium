@@ -339,10 +339,7 @@ export function EvolutionChapter3({
         </div>
       </ReplayableAnimation>
 
-      <div className="flex flex-wrap items-center justify-between gap-4 border-t border-botanical-sage/20 pt-4">
-        <span className="font-mono text-[0.7rem] text-botanical-sage uppercase">
-          Chapters 04–07 scheduled for Milestone 8 Step 3
-        </span>
+      <div className="flex flex-wrap items-center justify-end gap-4 border-t border-botanical-sage/20 pt-4">
         <button
           type="button"
           onClick={onBackToTree}
