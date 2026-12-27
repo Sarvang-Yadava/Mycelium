@@ -101,6 +101,14 @@ export function SiteFooter() {
               </li>
               <li>
                 <a
+                  href="/detective"
+                  className="editorial-link transition-colors hover:text-ivory-50"
+                >
+                  07 — Plant Detective &amp; Lab
+                </a>
+              </li>
+              <li>
+                <a
                   href="#atlas"
                   className="editorial-link transition-colors hover:text-ivory-50"
                 >
@@ -143,7 +151,46 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-wrap items-end justify-between gap-4 border-t border-ivory-50/10 pt-6 font-mono text-[0.75rem] tracking-[0.14em] text-[#a6b2a4] uppercase">
+        {/* Centered Gratitude, Design Inspiration Thanks & Creator Contact */}
+        <div className="mt-16 border-t border-ivory-50/12 pt-12 text-center">
+          <p className="font-mono text-[0.7rem] tracking-[0.22em] text-ochre-300 uppercase">
+            With Deep Gratitude
+          </p>
+          <p className="mx-auto mt-3 max-w-[58ch] font-serif text-[clamp(1.15rem,1rem+0.4vw,1.4rem)] leading-relaxed text-[#e6ede3]">
+            A big thank-you to everyone — the scientists, open-education teams,
+            photographers, illustrators, font designers, and even the websites
+            and games whose CSS &amp; motion craft inspired me to think about
+            styling this way.
+          </p>
+          <p className="mx-auto mt-2 max-w-[56ch] text-[0.84rem] text-[#b7c3b5]">
+            Full source, dataset, photo, font &amp; inspiration credits live in{" "}
+            <span className="font-mono text-[#d5e0c8]">SOURCES_AND_CREDITS.md</span>.
+          </p>
+
+          <div className="mt-8 flex flex-col items-center justify-center gap-3">
+            <p className="font-leaf text-[clamp(1.5rem,1.25rem+0.8vw,2rem)] tracking-wide text-ivory-50">
+              Made by Sarvang
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-mono text-[0.78rem] tracking-[0.12em] text-[#d5e0c8]">
+              <a
+                href="https://github.com/Sarvang-Yadava"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="editorial-link text-ivory-50 hover:text-[#b8f2b0]"
+              >
+                GitHub · Sarvang-Yadava
+              </a>
+              <span aria-hidden="true" className="hidden opacity-40 sm:inline">
+                •
+              </span>
+              <span className="text-[#c8d6be]">
+                Discord · <strong className="font-medium text-ivory-50">paradox084850</strong>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-10 flex flex-wrap items-end justify-between gap-4 border-t border-ivory-50/10 pt-6 font-mono text-[0.75rem] tracking-[0.14em] text-[#a6b2a4] uppercase">
           <span>Botanical Editorial Edition · Vol. I</span>
           <div className="flex items-center gap-4">
             <BotanicalSpecimenUnit
