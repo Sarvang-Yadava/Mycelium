@@ -83,10 +83,6 @@
   - **Kaiya Inouye** — `pexels-kaiya-inouye-559644190-32239161.jpg` → `plant-hero-04.webp`
   - **Optical Chemist** — `pexels-optical-chemist-340351297-30994370.jpg` → `plant-hero-05.webp`
   - **Thebaaru** — `pexels-thebaaru-17828564.jpg` → `plant-hero-06.webp`
-- **Project-Generated Editorial Plates (`public/images/`):**
-  - `hero-canopy.jpg` — Cover forest understory backdrop
-  - `hero-specimen.jpg` — Prologue fern herbarium voucher (`Dryopteris expansa`)
-  - `chapter-01-rhizosphere.jpg` — Macro rhizosphere cutaway
 
 ---
 
